@@ -1,6 +1,7 @@
 Release Notes
 
-Version 4.0.0-beta (Build - 2026112600)
+Version 4.0.0 (Build - 2026120400)
+Moved from Beta to Stable.
 Compatibility with Moodle 4.5 LTS and 5.3 LTS (PHP 8.1 to 8.4).
 Slack connection moved to OAuth v2 (oauth/v2/authorize and oauth.v2.access): Slack no longer allows new classic apps.
 The token test (auth.test) sends the token in the Authorization header.

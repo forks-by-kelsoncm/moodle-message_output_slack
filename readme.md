@@ -2,7 +2,7 @@
 
 Fork of [PoetOS/moodle-message_output_slack](https://github.com/PoetOS/moodle-message_output_slack) updated for Moodle 4.5 LTS and 5.3 LTS.
 
-This plugin experiments with providing a Moodle message provider plugin for Slack.
+This plugin provides a Moodle message output (processor) for Slack.
 
 It requires a Slack App be set up in the team, using https://api.slack.com/apps. Once created, the basic information screen for that
 App will show the Client ID and the Client Secret required for the Moodle plugin configuration.
@@ -28,8 +28,6 @@ for Slack until they do login to the correct Slack.
 I am trying to determine if there is a way to "force" the login to the correct team.
 
 -----
-*** This is a BETA release, and is not intended to be used in any production environment ***
-
 If you wish to contribute in any way, message me on github or to mike.churchward@poetgroup.org.
 
 -----
